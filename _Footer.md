@@ -1,0 +1,1 @@
+This is the wiki of [RPGChest](https://www.spigotmc.org/resources/rpg-chest-1-11-1-14.65787/)
