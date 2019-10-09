@@ -14,3 +14,4 @@
 * [Displayed name](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Displayed-name)
 * [Conditions](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Conditions)
 * [Keys](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Keys)
+* [Events](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Events)
