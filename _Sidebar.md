@@ -12,3 +12,4 @@
 * [Item table](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Item-table)
 * [Cooldown](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Cooldown)
 * [Displayed name](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Displayed-name)
+* [Conditions](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Conditions)
