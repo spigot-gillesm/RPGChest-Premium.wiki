@@ -1,6 +1,7 @@
 ## Conditions
 
 This option allows you to set conditions to open the container
+
 You can set as many conditions as you want
 
 ### Conditions list
