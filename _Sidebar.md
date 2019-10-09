@@ -8,3 +8,4 @@
 * [Getting started](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Getting-started)
 
 ### Container options
+* [Coordinate](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Coordinate)
