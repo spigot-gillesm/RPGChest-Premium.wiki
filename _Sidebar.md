@@ -9,3 +9,4 @@
 
 ### Container options
 * [Coordinate](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Coordinate)
+* [Item table](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Item-table)
