@@ -3,3 +3,6 @@
 ### General
 * [Installation](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Installation)
 * [Compatibilities](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Compatibilities)
+
+###Getting started
+[Getting started](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Getting-started)
