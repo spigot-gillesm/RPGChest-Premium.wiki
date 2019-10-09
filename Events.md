@@ -6,7 +6,7 @@ You can set as many events as you want but not fired by the same trigger (you ca
 
 ### Trigger list
 
-* on-open
+* **on-open**
 
 Fired when the container is opened\
 Syntax: on-open \<event-name\>
