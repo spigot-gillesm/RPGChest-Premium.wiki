@@ -15,3 +15,4 @@
 * [Conditions](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Conditions)
 * [Keys](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Keys)
 * [Events](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Events)
+* [Group](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Group)
