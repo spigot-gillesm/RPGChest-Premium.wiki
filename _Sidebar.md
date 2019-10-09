@@ -18,3 +18,4 @@
 * [Group](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Group)
 
 ### Custom item options
+* [Item options](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Item-options)
