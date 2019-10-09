@@ -1,0 +1,25 @@
+## Minecraft version compatibilities
+
+**Pay special attention to this list as if you're using a Minecraft version that is not listed here the plugin won't work!**
+
+* 1.14.x
+
+the 'x' character represents any number that is within the specific Minecraft version range
+
+## Plugin compatibilities
+
+Are you wondering if RPGChest can use other people's resources? Check here for a quick list of all the plugin compatibilities and the features it bring
+
+* **MMOItems**
+
+MMOItems is a very good resource allowing you to create customizable RPG items. RPGChest allows you to make the items you've created with MMOItems appear in the containers the same way a normal item (or RPGChest custom item) would do
+
+* **MythicMobs**
+
+RPGChest allows you to make the items you've created with MythicMobs appear in the containers the same way a normal item (or RPGChest custom item) would do
+
+* **SkillAPI**
+
+You can set required skill-level to your containers in order to be opened
+
+
