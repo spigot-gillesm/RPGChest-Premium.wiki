@@ -21,5 +21,6 @@
 * [Item options](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Item-options)
 
 ### Keys
+* [Key](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Key)
 
 ### Events
