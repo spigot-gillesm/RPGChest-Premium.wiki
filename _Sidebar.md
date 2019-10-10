@@ -17,5 +17,9 @@
 * [Events](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Events)
 * [Group](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Group)
 
-### Custom item options
+### Custom items
 * [Item options](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Item-options)
+
+### Keys
+
+### Events
