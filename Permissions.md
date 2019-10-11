@@ -25,3 +25,7 @@ Allow the use of all the commands related to keys
 * **rpgchest.menu**
 
 Allow the use of RPGChest menu
+
+***
+
+**If you want more precise conditions (like a condition for every single command and not just a condition for a general use) please contact me**
