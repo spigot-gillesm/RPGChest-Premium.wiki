@@ -1,5 +1,7 @@
 ## Displayed name
 
+***
+
 This option allows you to change the container's menu name by replacing the "Chest" string by the one you choose
 
 It supports color codes
