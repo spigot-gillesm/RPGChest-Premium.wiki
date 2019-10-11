@@ -1,6 +1,6 @@
 ## Key
 
-Keys are used to customize even more your containers. It looks a lot like a custom item but as it must act as a consumable regular item, it is simplified
+Keys are used to customize even more your containers. It looks a lot like a custom item but as it must act as a regular consumable item, it is simplified
 
 Each key created can then be used by any container or group
 
