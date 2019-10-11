@@ -1,5 +1,7 @@
 ## Commands
 
+**/rpgchest can be shorten to /rpgc. Every sub-command can be shorten to its first letter: /rpgchest container create Test Example_table -> /rpgc c c Test Example_table**
+
 ***
 
 ### General commands:
@@ -17,6 +19,8 @@ opens the plugin main menu
 * **/rpgchest container create \<container name\> <item table name/group name>**
 
 where \<container name\> is the unique name of the new container and <item table name/group name> is the container item table or group
+
+you must target a valid container while executing this command
 
 can be useful if you want to quickly create a lot of simple containers
 
