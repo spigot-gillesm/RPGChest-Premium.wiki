@@ -1,5 +1,7 @@
 ## Group
 
+***
+
 This option allows you to set the container's group
 
 A container can have only one group
