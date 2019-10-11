@@ -1,5 +1,7 @@
 ## Item table
 
+***
+
 This option allows you to change the attached item table of a container
 
 There should always be one item table attached to a container (the only case where it is not true is when the container has just been created)
