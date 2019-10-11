@@ -1,5 +1,9 @@
 ## Permissions
 
+Here is all the conditions needed in order to use the commands. Being op bypasses these conditions
+
+***
+
 ### Permission list
 
 * **rpgchest.container**
