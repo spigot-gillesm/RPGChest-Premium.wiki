@@ -1,5 +1,7 @@
 ## Minecraft version compatibilities
 
+***
+
 **Pay special attention to this list as if you're using a Minecraft version that is not listed here the plugin won't work!**
 
 * 1.14.x
@@ -8,6 +10,8 @@
 The 'x' character represents any number that is within the specific Minecraft version range
 
 ## Plugin compatibilities
+
+***
 
 Are you wondering if RPGChest can use other people's resources? Check here for a quick list of all the plugin compatibilities and the features it bring
 
