@@ -1,5 +1,7 @@
 ## Cooldown
 
+***
+
 This option allows you to modify how much time a container takes to reset its content
 
 You can change the cooldown by any value from 0 to a not-to-big-number. It must be an integer
