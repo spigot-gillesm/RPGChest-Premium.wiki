@@ -28,3 +28,4 @@
 * [Key](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Key)
 
 ### Events
+* [Event](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Event)
