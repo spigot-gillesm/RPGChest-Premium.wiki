@@ -29,3 +29,4 @@
 
 ### Events
 * [Event](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Event)
+* [Getting started](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Getting-started-with-events)
