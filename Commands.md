@@ -42,6 +42,12 @@ where \<item name\> is the RPGChest custom item name
 
 gives you a copy of the specified RPGChest custom item
 
+* **/rpgchest items load \<item name\>**
+
+where \<item name\> is the RPGChest custom item name
+
+Save the item's copy you're holding in the main hand in the items.yml file for you to use in game
+
 * **/rpgchest items table \<item table name\>**
 
 where \<item table name\> is the item table you want to generate
