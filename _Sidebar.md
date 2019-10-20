@@ -11,6 +11,7 @@
 
 ### Containers
 * [Container options](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Container-Options)
+* [Condition list](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Condition-List)
 
 ### Item tables
 
