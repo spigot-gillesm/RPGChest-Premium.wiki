@@ -10,14 +10,7 @@
 * [Getting started](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Getting-started)
 
 ### Containers
-* [Coordinate](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Coordinate)
-* [Item table](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Item-table)
-* [Cooldown](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Cooldown)
-* [Displayed name](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Displayed-name)
-* [Conditions](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Conditions)
-* [Keys](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Keys)
-* [Events](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Events)
-* [Group](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Group)
+* [Container options](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Container-Options)
 
 ### Item tables
 
