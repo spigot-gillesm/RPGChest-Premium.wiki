@@ -9,7 +9,7 @@
 ### Getting started
 * [Getting started](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Getting-started)
 
-### Container options
+### Containers
 * [Coordinate](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Coordinate)
 * [Item table](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Item-table)
 * [Cooldown](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Cooldown)
