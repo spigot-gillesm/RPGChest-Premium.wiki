@@ -1,0 +1,73 @@
+## Container options
+
+***
+
+### Coordinate
+
+Very simple here as this option's name tells what it is: It sets the container coordinate. If you want to move your container somewhere else without deleting/recreating the same container, click on the coordinate option and left click on another chest
+
+**Don't set 2 containers at the same coordinate**
+
+### Item table
+
+This option allows you to change the attached item table of a container
+
+There should always be one item table attached to a container (the only case where it is not true is when the container has just been created)
+
+You can remove a container's item table **only if the container is in a group where an item table is specified**
+
+### Cooldown
+
+This option allows you to modify how much time a container takes to reset its content
+
+You can change the cooldown by any value from 0 to a not-to-big-number. It must be an integer
+
+The cooldown is in seconds
+
+If no cooldown is specified (from the container or its group) then the cooldown will be the default plugin's cooldown (default is 180 seconds)
+
+### Displayed name
+
+This option allows you to change the container's menu name by replacing the "Chest" string by the one you choose
+
+It supports color codes
+
+If no displayed name is specified (from the container or its group) then the displayed name will be the default plugin's container displayed name (default is set to an empty string)
+
+### Conditions
+
+This option allows you to set conditions to open the container
+
+You can set as many conditions as you want
+
+Read the 'condition list' page for further informations
+
+### Keys
+
+This option allows you to set keys that are required (and consumed when used) to open the container
+
+You can set as many keys as you want
+
+You must specify the key amount (it must be an integer greater than 0)
+
+Syntax: <key-name> <amount>
+
+### Events
+
+This option allows you to set the container events that are fired under certain circumstances
+
+You can set as many events as you want but not fired by the same trigger (you can't set 2 events fired when a player opens the container*)
+
+### Groups
+
+This option allows you to set the container's group
+
+A container can have only one group
+
+The container options prevail on the group options
+
+Read the 'Group' page for more information on groups
+
+***
+
+###### *You can set as many actions per event as you want so it doesn't prevent you from doing multiple things at a time
