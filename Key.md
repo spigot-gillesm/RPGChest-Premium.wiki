@@ -25,6 +25,10 @@ Set the key lore. I highly recommend you to put a small description telling what
 
 Make the key glowy*
 
+* **Drops**
+
+Configure how the key should drop (from monsters or blocks)
+
 ***
 
 ###### *In fact, it adds the 'arrow_damage I' enchant along with a 'hide_enchants' item flag on the key
