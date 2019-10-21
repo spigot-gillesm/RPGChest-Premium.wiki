@@ -15,6 +15,10 @@
 * [Trigger list](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Trigger-list)
 
 ### Item tables
+* Item tables
+* Getting started
+* Setting external items
+* Setting potions
 
 ### Custom items
 * [Item options](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Item-options)
