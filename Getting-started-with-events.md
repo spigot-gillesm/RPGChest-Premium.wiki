@@ -12,9 +12,9 @@ This section is going to teach you how to create your very first RPGChest event
 
 3. Type in the new event unique name. I highly recommend you to start using names that make sens like 'zone1_event'
 
-4. Click on 'new event type'
+4. Click on 'Add an event type'
 
-5. Type in 'spawnmob'. Spawnmob is an event type name (the only one existing right now) and will allow you to make monsters spawn when this event is triggered. Check the event type list in the Event page of the wiki if you want to have more details
+5. In the new menu click on 'Spawnmob event'
 
 6. In the menu that is now displayed, click on 'new mobs'
 
