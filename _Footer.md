@@ -1,1 +1,1 @@
-This is the wiki of [RPGChest](https://www.spigotmc.org/resources/rpg-chest-1-11-1-14.65787/)
+This is the wiki of [RPGChestPremium](https://www.spigotmc.org/resources/launch-sale-20-rpgchest-premium-1-12-2-1-14.71939/) and [RPGChest](https://www.spigotmc.org/resources/rpg-chest-1-11-1-14.65787/)
