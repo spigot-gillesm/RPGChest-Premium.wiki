@@ -28,4 +28,6 @@ RPGChest allows you to make the items you've created with MythicMobs appear in t
 
 You can set required skill-level to your containers in order to be opened
 
+* **RPGRegen**
 
+[RPGRegen](https://www.spigotmc.org/resources/rpg-regen-1-11-1-14.65285/) allows you to have control over the way players regain their health through a smart combat detector system. You can use it to set a condition to your containers preventing players to open them while in combat
