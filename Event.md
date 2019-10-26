@@ -8,9 +8,9 @@ You can set as many different event types per event as you want
 
 Each event type has its own specificities
 
-## Event type list
-
 ***
+
+## Event type list
 
 Here is the full list of all the event types and an explanation of how to use it
 
