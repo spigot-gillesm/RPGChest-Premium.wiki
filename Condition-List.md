@@ -20,3 +20,9 @@ It must be an integer greater than 0
 
 Set the radius around the container that must be clean of monsters in order to open the container\
 It must be an integer greater than 0
+
+* **out-of-combat**
+
+**Requires RPGRegen to be present on the server**
+
+Prevent players in combat to open the container
