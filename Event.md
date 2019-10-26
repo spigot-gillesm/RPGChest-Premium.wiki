@@ -1,6 +1,6 @@
-## Event
-
 ***
+
+## Event
 
 Events is a powerful feature allowing you to create customized actions triggered on a specific moment. An event is a collection of event types
 
