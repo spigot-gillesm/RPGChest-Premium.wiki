@@ -45,5 +45,10 @@ Set the item to be an item coming from another plugin (like MMOItems). If you do
 
 ***
 
+**Note:**\
+If you wish to spawn items with custom name, lore, enchantments, etc.. you must create a custom item and import it in an item section. If you don't know how to do this, read the [Setting custom item](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Setting-custom-items) page
+
+***
+
 ###### *Set these options to the same value to make the same amount of items spawn every time
 ###### **Minecraft vanilla potions cannot be upgraded and extended at the same time. If you set both these options to true, the potion will be upgraded but no extended
