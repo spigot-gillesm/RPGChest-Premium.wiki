@@ -4,6 +4,8 @@
 
 Item tables is (with containers) the most important thing in RPGChest. It is through this feature that you're going to decide what can be found inside your containers, how rare the content is, how many things there are,...
 
+An item table is divided into item sections containing the configuration of each item of the item table
+
 ***
 
 ## Item table options
