@@ -1,3 +1,5 @@
+***
+
 ## Your first item table
 
 This section is going to teach you how to create your very first RPGChest item table
