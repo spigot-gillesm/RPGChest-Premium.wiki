@@ -45,3 +45,9 @@ Example_container:
 * The **15th** line is a key name followed by how many of these keys are needed
 * The **16th** line is the event key, opening the events section
 * The **17th** line is a trigger type name followed by the event name fired by this trigger
+
+***
+
+**Note**:
+
+If there's things regarding the manual configuration of the container.yml file you don't understand don't hesitate to contact me or use the Issues section of the wiki (using the 'Documentation' tag)
