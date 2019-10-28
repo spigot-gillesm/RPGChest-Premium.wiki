@@ -21,13 +21,17 @@
 * [Getting started](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Getting-started-with-item-tables)
 * [Setting custom items](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Setting-custom-items)
 * [Setting external items](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Setting-external-items)
+* Manual configuration
 
 ### Custom items
 * [Item options](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Item-options)
+* Manual configuration
 
 ### Keys
 * [Key](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Key)
+* Manual configuration
 
 ### Events
 * [Event](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Event)
 * [Getting started](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Getting-started-with-events)
+* Manual configuration
