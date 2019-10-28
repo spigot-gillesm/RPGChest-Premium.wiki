@@ -68,6 +68,22 @@ The container options prevail on the group options
 
 Read the 'Group' page for more information on groups
 
+### Type
+
+This option is not directly editable with the in-game gui
+
+This option determine what type of block the container is (used for the container spawning feature)
+
+It is determined when you set the container's coordinate
+
+###
+
+This option is not directly editable with the in-game gui
+
+This option determine what direction the container faces (used for the container spawning feature)
+
+It is determined when you set the container's coordinate
+
 ***
 
 ###### *You can set as many actions per event as you want so it doesn't prevent you from doing multiple things at a time
