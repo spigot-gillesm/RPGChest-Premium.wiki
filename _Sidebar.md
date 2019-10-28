@@ -13,6 +13,7 @@
 * [Container options](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Container-Options)
 * [Condition list](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Condition-List)
 * [Trigger list](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Trigger-list)
+* [Manual configuration](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Container-File)
 
 ### Item tables
 * [Item table](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Item-table)
