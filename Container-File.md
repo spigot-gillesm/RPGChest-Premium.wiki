@@ -1,3 +1,5 @@
+***
+
 ## Manual configuration
 
 This section is going to explain the content of the container.yml file in order to teach you how to manually configure it to create containers
