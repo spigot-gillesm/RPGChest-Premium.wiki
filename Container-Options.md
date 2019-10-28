@@ -76,7 +76,7 @@ This option determine what type of block the container is (used for the containe
 
 It is determined when you set the container's coordinate
 
-###
+### Facing
 
 This option is not directly editable with the in-game gui
 
