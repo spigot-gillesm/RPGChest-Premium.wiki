@@ -12,6 +12,8 @@ I'm going to use an example containing every customizable aspect of a container 
 
 If there is any option you don't know, please read the 'Container options', 'Trigger list' and 'Condition list' pages
 
+Everything is **case sensitive**! Mind the use of upper and lower case!
+
 ```yaml
 Example_container:
   world: world
