@@ -21,7 +21,7 @@
 * [Getting started](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Getting-started-with-item-tables)
 * [Setting custom items](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Setting-custom-items)
 * [Setting external items](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Setting-external-items)
-* Manual configuration
+* [Manual configuration](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Item-table-File)
 
 ### Custom items
 * [Item options](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Item-options)
