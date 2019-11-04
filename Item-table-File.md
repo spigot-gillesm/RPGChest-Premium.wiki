@@ -133,7 +133,7 @@ The name of the plugin you're referring to when setting an external item (exampl
 
 The name of the external item. Must be provided if the Provider is set
 
-#### 'Type'
+#### 'Type' (Optional)
 
 The MMOItem item type of the item. **Must be provided if Provider is set to 'mmoitems'** (example: DAGGER)
 
