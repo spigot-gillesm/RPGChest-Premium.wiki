@@ -51,15 +51,16 @@ Another_table:
   Min: 1
   Max: 2
   Items:
-    mmItem1:
+    mmItem:
       Provider: mythicmobs
       Name: SkeletonKingSword
       Chance: 1
       Min: 1
       Max: 1
-    mmItem2:
-      Provider: mythicmobs
-      Name: KingsCrown
+    mmoiItem:
+      Provider: mmoitems
+      Name: CUTLASS
+      Type: SWORD
       Chance: 3
       Min: 1
       Max: 1
