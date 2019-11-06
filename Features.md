@@ -10,6 +10,10 @@ This page will cover all the features and the planned features of RPGChest (Prem
 
 Almost every aspect of RPGChest is customizable and upcoming updates aim for an even more customizable resource. Make RPGChest a unique experience!
 
+### Compatible
+
+RPGChest has compatibilities with other RPG plugins such as MMOItems allowing you to use your unique items with it!
+
 ### In-game configuration | Premium
 
 RPGChest Premium comes up with a well designed in-game menu providing you with an easy and fast way to configure the plugin. No more hours spent in configuration files
