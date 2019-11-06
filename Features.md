@@ -16,7 +16,7 @@ Almost every aspect of RPGChest is customizable and upcoming updates aim for an 
 
 RPGChest Premium comes up with a well designed in-game menu providing you with an easy and fast way to configure the plugin. No more hours spent in configuration files
 
-![In-game Menu](https://i.imgur.com/LviD1il.gif)
+![In-game Menu](https://i.imgur.com/LviD1il.gifv)
 
 **Note**:\
 Configuration through files is of course still possible and is also explained in the wiki as the free version doesn't have the in-game menu
