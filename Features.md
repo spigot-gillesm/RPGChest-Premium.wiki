@@ -81,9 +81,9 @@ Set conditions such as required level in order to open a container
 
 ### [NEW] Particle animation | Premium
 
-![Particle Animation](https://user-images.githubusercontent.com/54368573/68296916-0065fe00-0096-11ea-91ff-51f130e2fbeb.gif)
-
 Set particle animations around your containers to help your players make the difference between decorative chests and RPG Chests
+
+![Particle Animation](https://user-images.githubusercontent.com/54368573/68296916-0065fe00-0096-11ea-91ff-51f130e2fbeb.gif)
 
 ***
 
