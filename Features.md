@@ -67,6 +67,8 @@ You can decide to lock your containers with special keys created through RPGChes
 
 Make your players collect key shard that must be put together in order to get the actual key
 
+![Key Sharding](https://user-images.githubusercontent.com/54368573/68297211-a9145d80-0096-11ea-84f4-a0a95c7a842f.gif)
+
 ### Loot system | Premium
 
 You can decide what monsters or blocks drop what keys and how often they should drop. Add objectives for your players!
