@@ -77,6 +77,8 @@ You can decide what monsters or blocks drop what keys and how often they should 
 
 Containers left empty can disappear and then reappear when the content is refreshed. Create a unique RPG experience!
 
+![Spawning System](https://user-images.githubusercontent.com/54368573/68297535-76b73000-0097-11ea-8468-8e1ddc640c1f.gif)
+
 ### Container conditions
 
 Set conditions such as required level in order to open a container
