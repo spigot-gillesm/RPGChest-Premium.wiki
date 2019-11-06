@@ -49,6 +49,10 @@ You can decide what items spawn in your containers along with lots of other para
 
 You can configure how much time is needed in order for your containers to be refreshed. Create common or super rare chests!
 
+### Groups
+
+You can create container groups in order to link your future containers to it. Get your containers configured in one click!
+
 ### Event system | Premium
 
 With RPGChest Premium you can make various thing happen when interacting with containers such as spawning monsters when players open them. Surprise your server fans!
