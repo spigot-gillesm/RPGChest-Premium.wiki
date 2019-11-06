@@ -1,5 +1,3 @@
-***
-
 ## Features
 
 This page will cover all the features and the planned features of RPGChest (Premium)
