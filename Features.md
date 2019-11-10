@@ -113,6 +113,12 @@ Here are some ideas that I want to implement into RPGChest. Some of them are ide
 
 * **More particle animation types**
 
+* **Lockpicking system/profession**
+
+* **keyring to store the keys/key shards**
+
+* **External item for keys**
+
 **Important note**:
 
 This list is not exhaustive and is not sorted in chronological order. Don't consider this as the ultimate way to go for RPGChest as other features might get implemented first and without appearing in this list before
