@@ -75,7 +75,7 @@ Make your players collect key shard that must be put together in order to get th
 
 You can decide what monsters or blocks drop what keys and how often they should drop. Add objectives for your players!
 
-### Vault Integration | Premium
+### [NEW] Vault Integration | Premium
 
 You can set how much money players can find in your containers. Your players will never miss such opportunities!
 
