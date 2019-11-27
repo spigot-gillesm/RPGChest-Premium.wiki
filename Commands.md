@@ -64,6 +64,6 @@ gives you a copy of the specified key
 
 ### Player commands:
 
-* **/keyring
+* **/keyring**
 
 Opens the player key ring inventory
