@@ -65,11 +65,15 @@ With RPGChest Premium you can make various thing happen when interacting with co
 
 You can decide to lock your containers with special keys created through RPGChest Premium that would be required to open your containers. Make your chests even more unique and special!
 
-### [NEW] Key sharding | Premium
+### Key sharding | Premium
 
 Make your players collect key shard that must be put together in order to get the actual key
 
 ![Key Sharding](https://user-images.githubusercontent.com/54368573/68297211-a9145d80-0096-11ea-84f4-a0a95c7a842f.gif)
+
+### [NEW] Key ring | Premium
+
+Your players can store their keys inside a special inventory. Give even more uniqueness sensations!
 
 ### Loot system | Premium
 
