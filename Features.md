@@ -75,6 +75,8 @@ Make your players collect key shard that must be put together in order to get th
 
 Your players can store their keys inside a special inventory. Give even more uniqueness sensations!
 
+![Key Ring](https://user-images.githubusercontent.com/54368573/69798359-719a5c00-11d1-11ea-86f0-7a7f9fd4f75e.gif)
+
 ### Loot system | Premium
 
 You can decide what monsters or blocks drop what keys and how often they should drop. Add objectives for your players!
