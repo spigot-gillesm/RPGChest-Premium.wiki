@@ -4,6 +4,7 @@
 
 **Pay special attention to this list as if you're using a Minecraft version that is not listed here the plugin won't work!**
 
+* 1.15.x
 * 1.14.x
 * 1.13.x
 * 1.12.2
