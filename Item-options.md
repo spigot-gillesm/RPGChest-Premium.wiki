@@ -24,7 +24,7 @@ Make the item unbreakable (or not) meaning the item won't loose its durability
 
 ### Flags
 
-Set the item flags Checl out [this page](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html#HIDE_ATTRIBUTES) to get the full list of all the flags and more information about them
+Set the item flags. Check out [this page](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html#HIDE_ATTRIBUTES) to get the full list of all the flags and more information about them
 
 ***
 
