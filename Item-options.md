@@ -18,6 +18,8 @@ Set the item lore
 
 Set the item enchants. Check out [this page](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html) to get the full list of all the enchant names
 
+[New] You can set [Crazy Enchantments](https://www.spigotmc.org/resources/crazy-enchantments.16470/) enchants on your items too. It works exactly the same as with vanilla enchantments
+
 ### Unbreakable
 
 Make the item unbreakable (or not) meaning the item won't loose its durability
