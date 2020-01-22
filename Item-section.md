@@ -39,6 +39,10 @@ Extend the potion effect duration to its maximum**
 
 Upgrade the potion effect to its maximum (level I -> level II)**
 
+### **Stack potions**
+
+Make the potions stack or not if more than one spawns in the container
+
 ### **Set item as external item**
 
 Set the item to be an item coming from another plugin (like MMOItems). If you don't know how to do this, please read the [Setting external items](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Setting-external-items) page
