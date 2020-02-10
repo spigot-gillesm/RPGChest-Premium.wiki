@@ -36,3 +36,7 @@ You can set required skill-level to your containers in order to be opened
 * **CrazyEnchantments**
 
 CrazyEnchantments brings additional enchants to your server. With RPGChest premium you can set enchants from CrazyEnchantments on the items you want to spawn in your containers, allowing for more customization
+
+* **QuantumRPG**
+
+QuantumRPG is a RPG core plugin allowing you to create special items (among other things). You can make the items coming from QuantumRPG spawning in your unique containers using the item table feature
