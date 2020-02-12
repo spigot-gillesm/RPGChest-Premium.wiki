@@ -20,7 +20,7 @@ Spawnmob event type allows you to spawn monsters. You can set as many different 
 
 * To add mobs to spawn, click on the "Add new mobs" button and write a mob section name that makes sens (like "mobs1". This method will be changed in a future update)
 
-* To change the mob type, click on the "Type" button and type in the mob type you want to spawn (you can find the full list of all the mob types [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html))
+* To change the mob type, click on the "Type" button and type in the mob type name (or the MythicMobs mob name) you want to spawn (you can find the full list of all the mob type names [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html))
 
 * To change how many of these monsters should spawn, click on the "Amount" button and type in the amount you want
 
