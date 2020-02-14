@@ -30,7 +30,7 @@ There is no need to reload the plugin or restart the server: As soon as you modi
 **Note**:\
 Reloading the plugin is still required when manually configuring the files
 
-### Garbage collector | Premium
+### Garbage collector | Premium (**Temporary disabled)
 
 Removing content you created can create dependency problems such as spawning custom items that don't exist anymore. RPGChest Premium will get rid of this problem for you by automatically removing configuration sections containing such issues. Let's save you some time!
 
