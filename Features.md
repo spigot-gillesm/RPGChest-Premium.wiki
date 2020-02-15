@@ -71,7 +71,7 @@ Make your players collect key shard that must be put together in order to get th
 
 ![Key Sharding](https://user-images.githubusercontent.com/54368573/68297211-a9145d80-0096-11ea-84f4-a0a95c7a842f.gif)
 
-### [NEW] Key ring | Premium
+### Key ring | Premium
 
 Your players can store their keys inside a special inventory. Give even more uniqueness sensations!
 
@@ -81,7 +81,7 @@ Your players can store their keys inside a special inventory. Give even more uni
 
 You can decide what monsters or blocks drop what keys and how often they should drop. Add objectives for your players!
 
-### [NEW] Vault Integration | Premium
+### Vault Integration | Premium
 
 You can set how much money players can find in your containers. Your players will never miss such opportunities!
 
@@ -95,11 +95,15 @@ Containers left empty can disappear and then reappear when the content is refres
 
 Set conditions such as required level in order to open a container
 
-### [NEW] Particle animation | Premium
+### Particle animation | Premium
 
 Set particle animations around your containers to help your players make the difference between decorative chests and RPG Chests
 
 ![Particle Animation](https://user-images.githubusercontent.com/54368573/68296916-0065fe00-0096-11ea-91ff-51f130e2fbeb.gif)
+
+### [NEW] Per player loot
+
+Decide wether a container has a shared loot or not. Need to create a chest for a quest that everyone has to do? Make the loot per player! Want to add a few world loot container? Just use the standard loot system!
 
 ***
 
