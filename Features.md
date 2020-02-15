@@ -101,7 +101,7 @@ Set particle animations around your containers to help your players make the dif
 
 ![Particle Animation](https://user-images.githubusercontent.com/54368573/68296916-0065fe00-0096-11ea-91ff-51f130e2fbeb.gif)
 
-### [NEW] Per player loot
+### [NEW] Per player loot | Premium
 
 Decide wether a container has a shared loot or not. Need to create a chest for a quest that everyone has to do? Make the loot per player! Want to add a few world loot container? Just use the standard loot system!
 
