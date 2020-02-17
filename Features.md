@@ -131,8 +131,6 @@ Here are some ideas that I want to implement into RPGChest. Some of them are ide
 
 * **Lockpicking system/profession**
 
-* **keyring to store the keys/key shards**
-
 * **External item for keys**
 
 **Important note**:
