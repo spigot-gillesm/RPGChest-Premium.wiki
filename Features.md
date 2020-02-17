@@ -18,7 +18,7 @@ RPGChest has compatibilities with other RPG plugins such as MMOItems allowing yo
 
 RPGChest Premium comes up with a well designed in-game menu providing you with an easy and fast way to configure the plugin. No more hours spent in configuration files
 
-![In-game Menu](https://user-images.githubusercontent.com/54368573/68296599-47072880-0095-11ea-9888-26a843535337.gif)
+![In-game-configuration](https://user-images.githubusercontent.com/54368573/74674749-53ca0b00-51b2-11ea-870b-070e17d9e80e.gif)
 
 **Note**:\
 Configuration through files is of course still possible and is also explained in the wiki as the free version doesn't have the in-game menu
