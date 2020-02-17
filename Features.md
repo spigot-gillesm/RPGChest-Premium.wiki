@@ -61,6 +61,8 @@ You can create container groups in order to link your future containers to it. G
 
 With RPGChest Premium you can make various thing happen when interacting with containers such as spawning monsters when players open them. Surprise your server fans!
 
+![Events](https://user-images.githubusercontent.com/54368573/74675331-9fc97f80-51b3-11ea-8ae0-cf642a9e788d.gif)
+
 ### Key system | Premium
 
 You can decide to lock your containers with special keys created through RPGChest Premium that would be required to open your containers. Make your chests even more unique and special!
