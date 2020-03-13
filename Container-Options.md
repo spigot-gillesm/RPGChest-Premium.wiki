@@ -26,7 +26,7 @@ The cooldown is in seconds
 
 If no cooldown is specified (from the container or its group) then the cooldown will be the default plugin's cooldown (default is 180 seconds)
 
-### Displayed name
+### Display name
 
 This option allows you to change the container's menu name by replacing the "Chest" string by the one you choose
 
@@ -58,15 +58,27 @@ This option allows you to set the container events that are fired under certain 
 
 You can set as many events as you want but not fired by the same trigger (you can't set 2 events fired when a player opens the container*)
 
-### Groups
+### Group
 
 This option allows you to set the container's group
 
 A container can have only one group
 
-The container options prevail on the group options
-
 Read the 'Group' page for more information on groups
+
+### Particles
+
+This option allows you to set particle spawning around the container
+
+### Despawning (MC 1.13+)
+
+This option allows you to decide if the container should despawn when left empty and then respawn when off cooldown
+
+It does nothing if the per player loot option is enable
+
+### Per player loot
+
+This option allows you to set the container content to be loot by everyone
 
 ### Type
 
