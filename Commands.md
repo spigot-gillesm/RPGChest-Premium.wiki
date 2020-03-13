@@ -58,11 +58,13 @@ simulate a spawn of random items in your inventory from the specified item table
 
 * **/rpgchest keys get \<key name\>**
 
+gives you a copy of the specified key
+
 * **/rpgchest keys give \<player\> \<key name\> \<amount\>**
 
-where \<key name\> is the key you want to get a copy of
+gives to the specified player a certain amount of the specified key
 
-gives you a copy of the specified key
+where \<key name\> is the key you want to get a copy of
 
 ### Player commands:
 
