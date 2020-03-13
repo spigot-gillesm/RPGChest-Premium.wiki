@@ -31,7 +31,7 @@ Make the key glowy*
 
 Configure how the key should drop (from monsters or blocks)
 
-### [NEW] Sharding
+### Sharding
 
 Configure how many shards must be put together in order to get the actual key. Key shards are obtained through the Drops system
 
