@@ -6,10 +6,6 @@ Here is all the conditions needed in order to use the commands. Being op bypasse
 
 ### Permission list
 
-* **rpgchest.container**
-
-Allow the use of all the commands related to containers
-
 * **rpgchest.reload**
 
 Allow the use of the reload command
