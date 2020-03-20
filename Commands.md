@@ -50,6 +50,12 @@ gives to the specified player a certain amount of the specified key
 
 where \<key name\> is the key you want to get a copy of
 
+### Item table commands:
+
+* **/rpgchest table save \<table name\>**
+
+saves the content of the target chest into an auto configured item table with the given name
+
 ### Player commands:
 
 * **/keyring**
