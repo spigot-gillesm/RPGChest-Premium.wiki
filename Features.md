@@ -57,6 +57,10 @@ You can configure how much time is needed in order for your containers to be ref
 
 You can create container groups in order to link your future containers to it. Get your containers configured in one click!
 
+### [NEW] World Chests Feature | Premium
+
+Replace vanilla world generated chests content with the items you want, including items coming from RPGChest compatible plugins!
+
 ### Event system | Premium
 
 With RPGChest Premium you can make various thing happen when interacting with containers such as spawning monsters when players open them. Surprise your server fans!
