@@ -40,3 +40,7 @@ CrazyEnchantments brings additional enchants to your server. With RPGChest premi
 * **QuantumRPG**
 
 QuantumRPG is a RPG core plugin allowing you to create special items (among other things). You can make the items coming from QuantumRPG spawning in your unique containers using the item table feature
+
+* **ItemsAdder**
+
+ItemsAdder allows you to easily create items with custom textures. If you want guns or blazing swords to spawn in your containers ItemsAdder is the way to go!
