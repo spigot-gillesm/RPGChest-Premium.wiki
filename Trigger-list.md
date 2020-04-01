@@ -2,9 +2,14 @@
 
 Here is the full list of all the container's event triggers
 
-***
+* ### on-open
 
-* **on-open**
+Fire the event when the container is opened
 
-Fired when the container is opened\
-Syntax: on-open \<event-name\>
+* ### on-close
+
+Fire the event when the container is closed
+
+* ### on-restock
+
+Fire the event when the container's content is refreshed
