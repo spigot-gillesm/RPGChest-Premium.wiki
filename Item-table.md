@@ -8,17 +8,17 @@ An item table is divided into item sections containing the configuration of each
 
 ***
 
-## Item table options
+## Item table main options
 
-* **Minimum amount**
+### Minimum amount
 
 Set the minimum amount that **must** spawn in a container*
 
-* **Maximum amount**
+### Maximum amount
 
 Set the maximum amount that **must** spawn in a container*
 
-* **Items**
+### Items
 
 Chose what items can spawn with this item table and how they should behave. Read the 'Getting started' section if you don't know how to use it
 
