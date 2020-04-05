@@ -22,6 +22,8 @@ Set the maximum amount that **must** spawn in a container*
 
 Chose what items can spawn with this item table and how they should behave. Read the 'Getting started' section if you don't know how to use it
 
+***
+
 ## Relative chance system
 
 The item tables use a relative chance system which means that it's not in percentage.
