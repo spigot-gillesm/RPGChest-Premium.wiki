@@ -4,28 +4,28 @@ Here is the full list of all the conditions you can apply to a container or a gr
 
 ***
 
-* **Level condition**
+### Level Condition
 
 Set the player required (vanilla) level in order to open the container\
 It must be an integer greater than 0 (as 0 would make no sens, right?)
 
-* **Player count limit**
+### Player Count Limit
 
 Set the amount of time a player can loot the container
 
-* **Skill level condition**
+### Skill Level Condition
 
 **Requires SkillAPI to be present on the server**
 
 Set the player required skill level in order to open the container\
 It must be an integer greater than 0
 
-* **Monsters nearby condition**
+### Monsters nearby condition
 
 Set the radius around the container that must be clean of monsters in order to open the container\
 It must be an integer greater than 0
 
-* **Out of combat condition**
+### Out of combat condition
 
 **Requires RPGRegen to be present on the server**
 
