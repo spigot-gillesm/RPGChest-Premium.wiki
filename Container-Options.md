@@ -80,6 +80,10 @@ It does nothing if the per player loot option is enable
 
 This option allows you to set the container content to be loot by everyone
 
+### Money
+
+This option allows you to give money when the container is opened. A Vault plugin must be installed in order for this option to work
+
 ### Type
 
 This option is not directly editable with the in-game gui
