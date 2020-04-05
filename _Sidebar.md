@@ -28,6 +28,9 @@
 * [Item options](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Item-options)
 * Manual configuration
 
+### World Chests
+* World Chest System
+
 ### Keys
 * [Key](https://github.com/spigot-gillesm/RPGChest-Premium/wiki/Key)
 * Manual configuration
