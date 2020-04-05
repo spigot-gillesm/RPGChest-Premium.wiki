@@ -1,5 +1,7 @@
 ## Item options
 
+Here is the list of all the options you can configure when creating/editing an item with RPGChest
+
 ***
 
 ### Material
