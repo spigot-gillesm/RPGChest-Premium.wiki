@@ -28,6 +28,30 @@ Make the item unbreakable (or not) meaning the item won't loose its durability
 
 Set the item flags. Check out [this page](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/ItemFlag.html#HIDE_ATTRIBUTES) to get the full list of all the flags and more information about them
 
-***
+### Attack Damage
 
-**More options are to come in future updates but as there are lots of item creation plugins, this is not the biggest priority (don't hesitate to ask for compatibilities if you want to be able to spawn special items from other resources in your RPGChest containers)**
+Set the item's attack damage
+
+### Attack Speed
+
+Set the item's attack speed (in number of attack per second)
+
+### Max Health
+
+The amount of additional maximum health the item grants
+
+### Armor
+
+The amount of armor the items grants
+
+### Armor Tougness
+
+The amount of armor toughness the item grants
+
+### Knockback Resistance
+
+The additional knockback resistance the item grants (between 0 and 1)
+
+### Movement Speed
+
+The additional movement speed the item grants (between 0 and 1)
