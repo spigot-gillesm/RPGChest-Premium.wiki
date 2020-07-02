@@ -8,6 +8,10 @@ Very simple here as this option's name tells what it is: It sets the container c
 
 **Don't set 2 containers at the same coordinate**
 
+### Radius
+
+Setting a value will make the container spawn at random positions within the given radius around the location. Only working in 1.13+
+
 ### Item table
 
 This option allows you to change the attached item table of a container
