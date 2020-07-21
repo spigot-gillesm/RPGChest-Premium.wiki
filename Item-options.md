@@ -57,3 +57,11 @@ The additional knockback resistance the item grants (between 0 and 1)
 ### Movement Speed
 
 The additional movement speed the item grants (between 0 and 1)
+
+### [New!] Commands
+
+The commands to run when using the item. Use <player> to target the item's user
+
+### [New!] Commands Cooldown
+
+The time in seconds before the commands can be run again
