@@ -53,19 +53,13 @@ You can decide what items spawn in your containers along with lots of other para
 
 You can configure how much time is needed in order for your containers to be refreshed. Create common or super rare chests!
 
-### Groups
-
-You can create container groups in order to link your future containers to it. Get your containers configured in one click!
-
-### [NEW] World Chests Feature | Premium
+### World Chests Feature | Premium
 
 Replace vanilla world generated chests content with the items you want, including items coming from RPGChest compatible plugins!
 
 ### Event system | Premium
 
 With RPGChest Premium you can make various thing happen when interacting with containers such as spawning monsters when players open them. Surprise your server fans!
-
-![Events](https://user-images.githubusercontent.com/54368573/74675331-9fc97f80-51b3-11ea-8ae0-cf642a9e788d.gif)
 
 ### Key system | Premium
 
@@ -75,17 +69,9 @@ You can decide to lock your containers with special keys created through RPGChes
 
 Make your players collect key shard that must be put together in order to get the actual key
 
-![Key Sharding](https://user-images.githubusercontent.com/54368573/68297211-a9145d80-0096-11ea-84f4-a0a95c7a842f.gif)
-
-### Key ring | Premium
-
-Your players can store their keys inside a special inventory. Give even more uniqueness sensations!
-
-![Key Ring](https://user-images.githubusercontent.com/54368573/69798359-719a5c00-11d1-11ea-86f0-7a7f9fd4f75e.gif)
-
 ### Loot system | Premium
 
-You can decide what monsters or blocks drop what keys and how often they should drop. Add objectives for your players!
+You can decide what monsters drop what keys and how often they should drop. Add objectives for your players!
 
 ### Vault Integration | Premium
 
@@ -95,8 +81,6 @@ You can set how much money players can find in your containers. Your players wil
 
 Containers left empty can disappear and then reappear when the content is refreshed. Create a unique RPG experience!
 
-![Spawning System](https://user-images.githubusercontent.com/54368573/68297535-76b73000-0097-11ea-8468-8e1ddc640c1f.gif)
-
 ### Container conditions
 
 Set conditions such as required level in order to open a container
@@ -105,9 +89,7 @@ Set conditions such as required level in order to open a container
 
 Set particle animations around your containers to help your players make the difference between decorative chests and RPG Chests
 
-![Particle Animation](https://user-images.githubusercontent.com/54368573/68296916-0065fe00-0096-11ea-91ff-51f130e2fbeb.gif)
-
-### [NEW] Per player loot | Premium
+### Per player loot | Premium
 
 Decide wether a container has a shared loot or not. Need to create a chest for a quest that everyone has to do? Make the loot per player! Want to add a few world loot container? Just use the standard loot system!
 
@@ -116,10 +98,6 @@ Decide wether a container has a shared loot or not. Need to create a chest for a
 ## Planned features
 
 Here are some ideas that I want to implement into RPGChest. Some of them are ideas suggested by the Spigot community (thanks again)!
-
-* **Replacing world generated chests**
-
-* **Random spawn of containers within a configurable area (+ timer)**
 
 * **Storybook system**
 
